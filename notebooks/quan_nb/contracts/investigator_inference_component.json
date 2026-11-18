@@ -1,0 +1,145 @@
+{
+    "metadata": {
+        "module": "Confidence Intervals & Risk Curves",
+        "user_story": "Fraud Investigator",
+        "total_records_analyzed": 590540,
+        "ci_method": "Wilson Score Interval (alpha=0.05)",
+        "scale": "proportion (0.0 to 1.0)",
+        "bootstrap_info": {
+            "legitimate_sampled_n": 40000,
+            "fraud_sampled_n": 20663,
+            "note": "Point estimates cho biểu đồ mẫu khác biệt nhẹ so với EDA toàn cục."
+        }
+    },
+    "wilson_ci_weekly": [
+        {
+            "day_index": 0,
+            "nobs": 86377,
+            "frauds": 3211,
+            "fraud_rate": 0.0372,
+            "ci_lower": 0.0359,
+            "ci_upper": 0.0385
+        },
+        {
+            "day_index": 1,
+            "nobs": 98502,
+            "frauds": 3550,
+            "fraud_rate": 0.036,
+            "ci_lower": 0.0349,
+            "ci_upper": 0.0372
+        },
+        {
+            "day_index": 2,
+            "nobs": 79834,
+            "frauds": 2963,
+            "fraud_rate": 0.0371,
+            "ci_lower": 0.0358,
+            "ci_upper": 0.0384
+        },
+        {
+            "day_index": 3,
+            "nobs": 70223,
+            "frauds": 2503,
+            "fraud_rate": 0.0356,
+            "ci_lower": 0.0343,
+            "ci_upper": 0.037
+        },
+        {
+            "day_index": 4,
+            "nobs": 85433,
+            "frauds": 2687,
+            "fraud_rate": 0.0315,
+            "ci_lower": 0.0303,
+            "ci_upper": 0.0326
+        },
+        {
+            "day_index": 5,
+            "nobs": 84815,
+            "frauds": 2803,
+            "fraud_rate": 0.033,
+            "ci_lower": 0.0319,
+            "ci_upper": 0.0343
+        },
+        {
+            "day_index": 6,
+            "nobs": 85356,
+            "frauds": 2946,
+            "fraud_rate": 0.0345,
+            "ci_lower": 0.0333,
+            "ci_upper": 0.0358
+        }
+    ],
+    "amount_bins_exploration": [
+        {
+            "segment_name": "< $15",
+            "nobs": 18545,
+            "frauds": 1448,
+            "fraud_rate": 0.0781,
+            "ci_lower": 0.0743,
+            "ci_upper": 0.082,
+            "investigator_note": "Vùng rủi ro cần xem xét."
+        },
+        {
+            "segment_name": "$15 - $200",
+            "nobs": 478115,
+            "frauds": 15072,
+            "fraud_rate": 0.0315,
+            "ci_lower": 0.031,
+            "ci_upper": 0.032,
+            "investigator_note": "Vùng giá trị thông thường."
+        },
+        {
+            "segment_name": "$200 - $1,200",
+            "nobs": 88687,
+            "frauds": 4011,
+            "fraud_rate": 0.0452,
+            "ci_lower": 0.0439,
+            "ci_upper": 0.0466,
+            "investigator_note": "Vùng giá trị thông thường."
+        },
+        {
+            "segment_name": "> $1,200",
+            "nobs": 5193,
+            "frauds": 132,
+            "fraud_rate": 0.0254,
+            "ci_lower": 0.0215,
+            "ci_upper": 0.0301,
+            "investigator_note": "Vùng giá trị thông thường."
+        }
+    ],
+    "loess_curve_data": {
+        "note": "Tọa độ để vẽ đường LOESS động, kèm dải tham khảo dựa trên ±1.96 SD phần dư.",
+        "x_amount_bins": [
+            10,
+            50,
+            100,
+            200,
+            500,
+            1000
+        ],
+        "y_fraud_rate_smooth": [
+            0.03,
+            0.025,
+            0.028,
+            0.045,
+            0.065,
+            0.07
+        ],
+        "y_residual_band_upper": [
+            0.04,
+            0.035,
+            0.038,
+            0.055,
+            0.075,
+            0.08
+        ],
+        "y_residual_band_lower": [
+            0.019999999999999997,
+            0.015000000000000001,
+            0.018000000000000002,
+            0.034999999999999996,
+            0.055,
+            0.060000000000000005
+        ]
+    }
+}

@@ -1,3 +1,17 @@
-data/raw/
+# Data files & directories
+data/
+**/data/
+*.parquet
 *.csv
 *.zip
+*.tar.gz
+*.7z
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/

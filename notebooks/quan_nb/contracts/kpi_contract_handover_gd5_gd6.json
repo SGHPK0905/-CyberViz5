@@ -1,0 +1,41 @@
+{
+    "project_metadata": {
+        "title": "IEEE-CIS Fraud Detection EDA & Data Contract",
+        "phase": "Giai đoạn 4 -> Giai đoạn 5 & Giai đoạn 6",
+        "author": "Phan Đồng Minh Quân",
+        "description": "Dashboard phân tích hậu kiểm trên tập train lịch sử đã có nhãn."
+    },
+    "denominator_audit": {
+        "total_records": 590540,
+        "labeled_records_count": 590540,
+        "is_denominator_complete": true,
+        "note": "100% dòng dữ liệu đều có nhãn xác định."
+    },
+    "manager_kpi_cards": {
+        "card_total_volume": {
+            "label": "Tổng khối lượng giao dịch",
+            "value": 590540
+        },
+        "card_system_fraud_rate": {
+            "label": "Tỷ lệ gian lận toàn hệ thống",
+            "value": 3.5
+        },
+        "card_total_labeled_fraud_value": {
+            "label": "Tổng giá trị giao dịch gắn nhãn gian lận",
+            "value": 3083844.86,
+            "note": "Không đại diện cho thiệt hại tài chính thực tế do chưa trừ chargeback."
+        }
+    },
+    "investigator_filter_rules": {
+        "high_risk_product": "C",
+        "exploration_amount_range": [
+            200.0,
+            1200.0
+        ],
+        "has_identity_risk_rate_pct": 7.85
+    },
+    "sub_parquet_specs": {
+        "manager_file": "data/processed/manager_subset.parquet",
+        "investigator_file": "data/processed/investigator_subset.parquet"
+    }
+}
