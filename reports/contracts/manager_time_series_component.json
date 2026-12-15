@@ -1,0 +1,1693 @@
+{
+  "metadata": {
+    "module": "Time-Series & LOESS Trend",
+    "user_story": "Risk Manager",
+    "total_days_observed": 182,
+    "denominator_verified": 590540,
+    "baseline_fraud_rate_pct": 3.4990009144173126
+  },
+  "daily_time_series": [
+    {
+      "TransactionDayIndex": 1,
+      "total_tx": 5122,
+      "fraud_tx": 112,
+      "fraud_rate_pct": 2.1866458414681764,
+      "loess_trend": 2.972670407436227,
+      "loess_ci_lower": 1.4068979808199014,
+      "loess_ci_upper": 4.538442834052552
+    },
+    {
+      "TransactionDayIndex": 2,
+      "total_tx": 3730,
+      "fraud_tx": 123,
+      "fraud_rate_pct": 3.2975871313672926,
+      "loess_trend": 2.9402759423388467,
+      "loess_ci_lower": 1.3745035157225212,
+      "loess_ci_upper": 4.506048368955172
+    },
+    {
+      "TransactionDayIndex": 3,
+      "total_tx": 3241,
+      "fraud_tx": 92,
+      "fraud_rate_pct": 2.8386300524529466,
+      "loess_trend": 2.907456356956793,
+      "loess_ci_lower": 1.3416839303404673,
+      "loess_ci_upper": 4.473228783573118
+    },
+    {
+      "TransactionDayIndex": 4,
+      "total_tx": 4036,
+      "fraud_tx": 115,
+      "fraud_rate_pct": 2.8493557978196233,
+      "loess_trend": 2.874349745455934,
+      "loess_ci_lower": 1.3085773188396084,
+      "loess_ci_upper": 4.440122172072259
+    },
+    {
+      "TransactionDayIndex": 5,
+      "total_tx": 3964,
+      "fraud_tx": 127,
+      "fraud_rate_pct": 3.203834510595358,
+      "loess_trend": 2.841097427028458,
+      "loess_ci_lower": 1.2753250004121324,
+      "loess_ci_upper": 4.406869853644784
+    },
+    {
+      "TransactionDayIndex": 6,
+      "total_tx": 3717,
+      "fraud_tx": 99,
+      "fraud_rate_pct": 2.663438256658596,
+      "loess_trend": 2.8078359783835283,
+      "loess_ci_lower": 1.2420635517672027,
+      "loess_ci_upper": 4.373608404999854
+    },
+    {
+      "TransactionDayIndex": 7,
+      "total_tx": 3786,
+      "fraud_tx": 136,
+      "fraud_rate_pct": 3.5921817221341787,
+      "loess_trend": 2.774630215532731,
+      "loess_ci_lower": 1.2088577889164054,
+      "loess_ci_upper": 4.340402642149057
+    },
+    {
+      "TransactionDayIndex": 8,
+      "total_tx": 3999,
+      "fraud_tx": 93,
+      "fraud_rate_pct": 2.3255813953488373,
+      "loess_trend": 2.74149595002284,
+      "loess_ci_lower": 1.1757235234065144,
+      "loess_ci_upper": 4.307268376639166
+    },
+    {
+      "TransactionDayIndex": 9,
+      "total_tx": 3907,
+      "fraud_tx": 119,
+      "fraud_rate_pct": 3.045815203480932,
+      "loess_trend": 2.708278048542557,
+      "loess_ci_lower": 1.1425056219262315,
+      "loess_ci_upper": 4.274050475158883
+    },
+    {
+      "TransactionDayIndex": 10,
+      "total_tx": 3445,
+      "fraud_tx": 90,
+      "fraud_rate_pct": 2.6124818577648767,
+      "loess_trend": 2.6747420650399447,
+      "loess_ci_lower": 1.1089696384236192,
+      "loess_ci_upper": 4.2405144916562705
+    },
+    {
+      "TransactionDayIndex": 11,
+      "total_tx": 4319,
+      "fraud_tx": 123,
+      "fraud_rate_pct": 2.847881454040287,
+      "loess_trend": 2.6404429151650453,
+      "loess_ci_lower": 1.0746704885487197,
+      "loess_ci_upper": 4.206215341781371
+    },
+    {
+      "TransactionDayIndex": 12,
+      "total_tx": 4164,
+      "fraud_tx": 84,
+      "fraud_rate_pct": 2.0172910662824206,
+      "loess_trend": 2.6046115582318192,
+      "loess_ci_lower": 1.0388391316154937,
+      "loess_ci_upper": 4.1703839848481445
+    },
+    {
+      "TransactionDayIndex": 13,
+      "total_tx": 4183,
+      "fraud_tx": 82,
+      "fraud_rate_pct": 1.960315562993067,
+      "loess_trend": 2.565796412185717,
+      "loess_ci_lower": 1.0000239855693913,
+      "loess_ci_upper": 4.131568838802043
+    },
+    {
+      "TransactionDayIndex": 14,
+      "total_tx": 4446,
+      "fraud_tx": 126,
+      "fraud_rate_pct": 2.834008097165992,
+      "loess_trend": 2.521452221150123,
+      "loess_ci_lower": 0.9556797945337976,
+      "loess_ci_upper": 4.0872246477664484
+    },
+    {
+      "TransactionDayIndex": 15,
+      "total_tx": 5034,
+      "fraud_tx": 143,
+      "fraud_rate_pct": 2.840683353198252,
+      "loess_trend": 2.4697062993579024,
+      "loess_ci_lower": 0.9039338727415769,
+      "loess_ci_upper": 4.035478725974228
+    },
+    {
+      "TransactionDayIndex": 16,
+      "total_tx": 4325,
+      "fraud_tx": 70,
+      "fraud_rate_pct": 1.6184971098265895,
+      "loess_trend": 2.4243354438431393,
+      "loess_ci_lower": 0.8585630172268137,
+      "loess_ci_upper": 3.9901078704594646
+    },
+    {
+      "TransactionDayIndex": 17,
+      "total_tx": 3805,
+      "fraud_tx": 126,
+      "fraud_rate_pct": 3.3114323258869907,
+      "loess_trend": 2.3908266954395963,
+      "loess_ci_lower": 0.8250542688232707,
+      "loess_ci_upper": 3.9565991220559216
+    },
+    {
+      "TransactionDayIndex": 18,
+      "total_tx": 5585,
+      "fraud_tx": 161,
+      "fraud_rate_pct": 2.88272157564906,
+      "loess_trend": 2.3739388656046643,
+      "loess_ci_lower": 0.8081664389883387,
+      "loess_ci_upper": 3.9397112922209896
+    },
+    {
+      "TransactionDayIndex": 19,
+      "total_tx": 5526,
+      "fraud_tx": 118,
+      "fraud_rate_pct": 2.135360115816142,
+      "loess_trend": 2.3756136233744694,
+      "loess_ci_lower": 0.8098411967581438,
+      "loess_ci_upper": 3.941386049990795
+    },
+    {
+      "TransactionDayIndex": 20,
+      "total_tx": 5749,
+      "fraud_tx": 135,
+      "fraud_rate_pct": 2.348234475560967,
+      "loess_trend": 2.3941459725518994,
+      "loess_ci_lower": 0.8283735459355739,
+      "loess_ci_upper": 3.9599183991682247
+    },
+    {
+      "TransactionDayIndex": 21,
+      "total_tx": 5677,
+      "fraud_tx": 116,
+      "fraud_rate_pct": 2.043332746168751,
+      "loess_trend": 2.4283310316287077,
+      "loess_ci_lower": 0.8625586050123821,
+      "loess_ci_upper": 3.994103458245033
+    },
+    {
+      "TransactionDayIndex": 22,
+      "total_tx": 6852,
+      "fraud_tx": 147,
+      "fraud_rate_pct": 2.1453590192644483,
+      "loess_trend": 2.475643889217118,
+      "loess_ci_lower": 0.9098714626007924,
+      "loess_ci_upper": 4.041416315833444
+    },
+    {
+      "TransactionDayIndex": 23,
+      "total_tx": 5872,
+      "fraud_tx": 106,
+      "fraud_rate_pct": 1.805177111716621,
+      "loess_trend": 2.5319293947440586,
+      "loess_ci_lower": 0.9661569681277331,
+      "loess_ci_upper": 4.097701821360384
+    },
+    {
+      "TransactionDayIndex": 24,
+      "total_tx": 6065,
+      "fraud_tx": 76,
+      "fraud_rate_pct": 1.2530915086562242,
+      "loess_trend": 2.5933082352966124,
+      "loess_ci_lower": 1.0275358086802868,
+      "loess_ci_upper": 4.159080661912938
+    },
+    {
+      "TransactionDayIndex": 25,
+      "total_tx": 5742,
+      "fraud_tx": 63,
+      "fraud_rate_pct": 1.09717868338558,
+      "loess_trend": 2.658404964200245,
+      "loess_ci_lower": 1.0926325375839194,
+      "loess_ci_upper": 4.22417739081657
+    },
+    {
+      "TransactionDayIndex": 26,
+      "total_tx": 3458,
+      "fraud_tx": 82,
+      "fraud_rate_pct": 2.371312897628687,
+      "loess_trend": 2.727786192930618,
+      "loess_ci_lower": 1.1620137663142927,
+      "loess_ci_upper": 4.2935586195469435
+    },
+    {
+      "TransactionDayIndex": 27,
+      "total_tx": 3585,
+      "fraud_tx": 100,
+      "fraud_rate_pct": 2.789400278940028,
+      "loess_trend": 2.8030959231726826,
+      "loess_ci_lower": 1.237323496556357,
+      "loess_ci_upper": 4.368868349789008
+    },
+    {
+      "TransactionDayIndex": 28,
+      "total_tx": 3332,
+      "fraud_tx": 150,
+      "fraud_rate_pct": 4.501800720288116,
+      "loess_trend": 2.8858049843279936,
+      "loess_ci_lower": 1.320032557711668,
+      "loess_ci_upper": 4.451577410944319
+    },
+    {
+      "TransactionDayIndex": 29,
+      "total_tx": 4302,
+      "fraud_tx": 129,
+      "fraud_rate_pct": 2.9986052998605297,
+      "loess_trend": 2.9759422798610657,
+      "loess_ci_lower": 1.4101698532447402,
+      "loess_ci_upper": 4.541714706477391
+    },
+    {
+      "TransactionDayIndex": 30,
+      "total_tx": 3371,
+      "fraud_tx": 158,
+      "fraud_rate_pct": 4.687036487689113,
+      "loess_trend": 3.0727626275692024,
+      "loess_ci_lower": 1.5069902009528768,
+      "loess_ci_upper": 4.638535054185528
+    },
+    {
+      "TransactionDayIndex": 31,
+      "total_tx": 2982,
+      "fraud_tx": 149,
+      "fraud_rate_pct": 4.99664654594232,
+      "loess_trend": 3.1777034405783215,
+      "loess_ci_lower": 1.611931013961996,
+      "loess_ci_upper": 4.743475867194647
+    },
+    {
+      "TransactionDayIndex": 32,
+      "total_tx": 2387,
+      "fraud_tx": 51,
+      "fraud_rate_pct": 2.13657310431504,
+      "loess_trend": 3.2883926101936907,
+      "loess_ci_lower": 1.7226201835773651,
+      "loess_ci_upper": 4.854165036810016
+    },
+    {
+      "TransactionDayIndex": 33,
+      "total_tx": 3403,
+      "fraud_tx": 123,
+      "fraud_rate_pct": 3.614457831325301,
+      "loess_trend": 3.3998039085964176,
+      "loess_ci_lower": 1.834031481980092,
+      "loess_ci_upper": 4.965576335212743
+    },
+    {
+      "TransactionDayIndex": 34,
+      "total_tx": 4264,
+      "fraud_tx": 159,
+      "fraud_rate_pct": 3.7288930581613506,
+      "loess_trend": 3.5065812070266973,
+      "loess_ci_lower": 1.9408087804103717,
+      "loess_ci_upper": 5.072353633643023
+    },
+    {
+      "TransactionDayIndex": 35,
+      "total_tx": 3830,
+      "fraud_tx": 120,
+      "fraud_rate_pct": 3.1331592689295036,
+      "loess_trend": 3.601995234055458,
+      "loess_ci_lower": 2.036222807439133,
+      "loess_ci_upper": 5.1677676606717835
+    },
+    {
+      "TransactionDayIndex": 36,
+      "total_tx": 3571,
+      "fraud_tx": 135,
+      "fraud_rate_pct": 3.7804536544385328,
+      "loess_trend": 3.680988451394202,
+      "loess_ci_lower": 2.115216024777877,
+      "loess_ci_upper": 5.2467608780105275
+    },
+    {
+      "TransactionDayIndex": 37,
+      "total_tx": 3030,
+      "fraud_tx": 126,
+      "fraud_rate_pct": 4.158415841584159,
+      "loess_trend": 3.742567169557146,
+      "loess_ci_lower": 2.17679474294082,
+      "loess_ci_upper": 5.308339596173472
+    },
+    {
+      "TransactionDayIndex": 38,
+      "total_tx": 2544,
+      "fraud_tx": 110,
+      "fraud_rate_pct": 4.323899371069182,
+      "loess_trend": 3.790856993052451,
+      "loess_ci_lower": 2.2250845664361254,
+      "loess_ci_upper": 5.356629419668777
+    },
+    {
+      "TransactionDayIndex": 39,
+      "total_tx": 3017,
+      "fraud_tx": 117,
+      "fraud_rate_pct": 3.8780245276764997,
+      "loess_trend": 3.832394942095876,
+      "loess_ci_lower": 2.2666225154795505,
+      "loess_ci_upper": 5.398167368712201
+    },
+    {
+      "TransactionDayIndex": 40,
+      "total_tx": 2914,
+      "fraud_tx": 109,
+      "fraud_rate_pct": 3.740562800274537,
+      "loess_trend": 3.8730722156920168,
+      "loess_ci_lower": 2.3072997890756914,
+      "loess_ci_upper": 5.438844642308342
+    },
+    {
+      "TransactionDayIndex": 41,
+      "total_tx": 2962,
+      "fraud_tx": 121,
+      "fraud_rate_pct": 4.085077650236327,
+      "loess_trend": 3.9149910397757233,
+      "loess_ci_lower": 2.3492186131593975,
+      "loess_ci_upper": 5.480763466392049
+    },
+    {
+      "TransactionDayIndex": 42,
+      "total_tx": 2881,
+      "fraud_tx": 85,
+      "fraud_rate_pct": 2.950364456785838,
+      "loess_trend": 3.9563954113594177,
+      "loess_ci_lower": 2.390622984743092,
+      "loess_ci_upper": 5.5221678379757435
+    },
+    {
+      "TransactionDayIndex": 43,
+      "total_tx": 3606,
+      "fraud_tx": 160,
+      "fraud_rate_pct": 4.437049362174155,
+      "loess_trend": 3.9931603166761858,
+      "loess_ci_lower": 2.42738789005986,
+      "loess_ci_upper": 5.5589327432925115
+    },
+    {
+      "TransactionDayIndex": 44,
+      "total_tx": 2786,
+      "fraud_tx": 119,
+      "fraud_rate_pct": 4.271356783919598,
+      "loess_trend": 4.024313633594108,
+      "loess_ci_lower": 2.458541206977783,
+      "loess_ci_upper": 5.590086060210433
+    },
+    {
+      "TransactionDayIndex": 45,
+      "total_tx": 2300,
+      "fraud_tx": 100,
+      "fraud_rate_pct": 4.3478260869565215,
+      "loess_trend": 4.047207069964885,
+      "loess_ci_lower": 2.4814346433485595,
+      "loess_ci_upper": 5.61297949658121
+    },
+    {
+      "TransactionDayIndex": 46,
+      "total_tx": 2786,
+      "fraud_tx": 117,
+      "fraud_rate_pct": 4.1995692749461595,
+      "loess_trend": 4.060422159439782,
+      "loess_ci_lower": 2.494649732823457,
+      "loess_ci_upper": 5.626194586056108
+    },
+    {
+      "TransactionDayIndex": 47,
+      "total_tx": 2971,
+      "fraud_tx": 91,
+      "fraud_rate_pct": 3.0629417704476607,
+      "loess_trend": 4.065521369416104,
+      "loess_ci_lower": 2.499748942799779,
+      "loess_ci_upper": 5.63129379603243
+    },
+    {
+      "TransactionDayIndex": 48,
+      "total_tx": 3062,
+      "fraud_tx": 115,
+      "fraud_rate_pct": 3.7557152188112344,
+      "loess_trend": 4.062910192615996,
+      "loess_ci_lower": 2.4971377659996703,
+      "loess_ci_upper": 5.628682619232321
+    },
+    {
+      "TransactionDayIndex": 49,
+      "total_tx": 3053,
+      "fraud_tx": 121,
+      "fraud_rate_pct": 3.963314772355061,
+      "loess_trend": 4.054374775708142,
+      "loess_ci_lower": 2.488602349091817,
+      "loess_ci_upper": 5.620147202324468
+    },
+    {
+      "TransactionDayIndex": 50,
+      "total_tx": 3336,
+      "fraud_tx": 175,
+      "fraud_rate_pct": 5.2458033573141485,
+      "loess_trend": 4.045496862853738,
+      "loess_ci_lower": 2.4797244362374125,
+      "loess_ci_upper": 5.611269289470063
+    },
+    {
+      "TransactionDayIndex": 51,
+      "total_tx": 2826,
+      "fraud_tx": 148,
+      "fraud_rate_pct": 5.237084217975937,
+      "loess_trend": 4.040738488915385,
+      "loess_ci_lower": 2.4749660622990595,
+      "loess_ci_upper": 5.60651091553171
+    },
+    {
+      "TransactionDayIndex": 52,
+      "total_tx": 2333,
+      "fraud_tx": 114,
+      "fraud_rate_pct": 4.88641234462066,
+      "loess_trend": 4.043273442223174,
+      "loess_ci_lower": 2.4775010156068484,
+      "loess_ci_upper": 5.609045868839499
+    },
+    {
+      "TransactionDayIndex": 53,
+      "total_tx": 2908,
+      "fraud_tx": 79,
+      "fraud_rate_pct": 2.7166437414030264,
+      "loess_trend": 4.053233080654841,
+      "loess_ci_lower": 2.4874606540385154,
+      "loess_ci_upper": 5.619005507271166
+    },
+    {
+      "TransactionDayIndex": 54,
+      "total_tx": 2798,
+      "fraud_tx": 112,
+      "fraud_rate_pct": 4.0028591851322375,
+      "loess_trend": 4.066458638967241,
+      "loess_ci_lower": 2.5006862123509155,
+      "loess_ci_upper": 5.632231065583566
+    },
+    {
+      "TransactionDayIndex": 55,
+      "total_tx": 2771,
+      "fraud_tx": 76,
+      "fraud_rate_pct": 2.7426921688920967,
+      "loess_trend": 4.078310719797334,
+      "loess_ci_lower": 2.5125382931810085,
+      "loess_ci_upper": 5.644083146413659
+    },
+    {
+      "TransactionDayIndex": 56,
+      "total_tx": 2789,
+      "fraud_tx": 158,
+      "fraud_rate_pct": 5.665112943707422,
+      "loess_trend": 4.084893041106192,
+      "loess_ci_lower": 2.519120614489867,
+      "loess_ci_upper": 5.650665467722518
+    },
+    {
+      "TransactionDayIndex": 57,
+      "total_tx": 3274,
+      "fraud_tx": 109,
+      "fraud_rate_pct": 3.329260843005498,
+      "loess_trend": 4.085870081314161,
+      "loess_ci_lower": 2.5200976546978353,
+      "loess_ci_upper": 5.651642507930486
+    },
+    {
+      "TransactionDayIndex": 58,
+      "total_tx": 2681,
+      "fraud_tx": 102,
+      "fraud_rate_pct": 3.8045505408429694,
+      "loess_trend": 4.082601321647441,
+      "loess_ci_lower": 2.5168288950311153,
+      "loess_ci_upper": 5.648373748263766
+    },
+    {
+      "TransactionDayIndex": 59,
+      "total_tx": 2402,
+      "fraud_tx": 168,
+      "fraud_rate_pct": 6.994171523730225,
+      "loess_trend": 4.076265989153098,
+      "loess_ci_lower": 2.510493562536773,
+      "loess_ci_upper": 5.642038415769424
+    },
+    {
+      "TransactionDayIndex": 60,
+      "total_tx": 2932,
+      "fraud_tx": 108,
+      "fraud_rate_pct": 3.6834924965893587,
+      "loess_trend": 4.066740269429882,
+      "loess_ci_lower": 2.500967842813557,
+      "loess_ci_upper": 5.6325126960462075
+    },
+    {
+      "TransactionDayIndex": 61,
+      "total_tx": 3111,
+      "fraud_tx": 112,
+      "fraud_rate_pct": 3.600128576020572,
+      "loess_trend": 4.056790408111027,
+      "loess_ci_lower": 2.4910179814947018,
+      "loess_ci_upper": 5.622562834727352
+    },
+    {
+      "TransactionDayIndex": 62,
+      "total_tx": 3057,
+      "fraud_tx": 165,
+      "fraud_rate_pct": 5.397448478900883,
+      "loess_trend": 4.051488008018917,
+      "loess_ci_lower": 2.4857155814025917,
+      "loess_ci_upper": 5.617260434635242
+    },
+    {
+      "TransactionDayIndex": 63,
+      "total_tx": 3975,
+      "fraud_tx": 163,
+      "fraud_rate_pct": 4.10062893081761,
+      "loess_trend": 4.054221766971732,
+      "loess_ci_lower": 2.488449340355407,
+      "loess_ci_upper": 5.619994193588058
+    },
+    {
+      "TransactionDayIndex": 64,
+      "total_tx": 4317,
+      "fraud_tx": 234,
+      "fraud_rate_pct": 5.420430854760251,
+      "loess_trend": 4.0650907914798875,
+      "loess_ci_lower": 2.499318364863562,
+      "loess_ci_upper": 5.630863218096213
+    },
+    {
+      "TransactionDayIndex": 65,
+      "total_tx": 3209,
+      "fraud_tx": 183,
+      "fraud_rate_pct": 5.702711124961047,
+      "loess_trend": 4.080019501415363,
+      "loess_ci_lower": 2.5142470747990373,
+      "loess_ci_upper": 5.645791928031688
+    },
+    {
+      "TransactionDayIndex": 66,
+      "total_tx": 2584,
+      "fraud_tx": 85,
+      "fraud_rate_pct": 3.289473684210526,
+      "loess_trend": 4.092259345548743,
+      "loess_ci_lower": 2.5264869189324175,
+      "loess_ci_upper": 5.658031772165068
+    },
+    {
+      "TransactionDayIndex": 67,
+      "total_tx": 3223,
+      "fraud_tx": 120,
+      "fraud_rate_pct": 3.7232392181197644,
+      "loess_trend": 4.097057274854111,
+      "loess_ci_lower": 2.531284848237786,
+      "loess_ci_upper": 5.662829701470437
+    },
+    {
+      "TransactionDayIndex": 68,
+      "total_tx": 3158,
+      "fraud_tx": 111,
+      "fraud_rate_pct": 3.5148828372387584,
+      "loess_trend": 4.092991893969236,
+      "loess_ci_lower": 2.5272194673529107,
+      "loess_ci_upper": 5.658764320585561
+    },
+    {
+      "TransactionDayIndex": 69,
+      "total_tx": 3130,
+      "fraud_tx": 118,
+      "fraud_rate_pct": 3.769968051118211,
+      "loess_trend": 4.079627786177909,
+      "loess_ci_lower": 2.5138553595615836,
+      "loess_ci_upper": 5.645400212794234
+    },
+    {
+      "TransactionDayIndex": 70,
+      "total_tx": 2913,
+      "fraud_tx": 145,
+      "fraud_rate_pct": 4.977686234122897,
+      "loess_trend": 4.056839962447941,
+      "loess_ci_lower": 2.4910675358316157,
+      "loess_ci_upper": 5.622612389064266
+    },
+    {
+      "TransactionDayIndex": 71,
+      "total_tx": 3267,
+      "fraud_tx": 152,
+      "fraud_rate_pct": 4.65258647076829,
+      "loess_trend": 4.023194971230262,
+      "loess_ci_lower": 2.4574225446139364,
+      "loess_ci_upper": 5.588967397846587
+    },
+    {
+      "TransactionDayIndex": 72,
+      "total_tx": 2744,
+      "fraud_tx": 94,
+      "fraud_rate_pct": 3.4256559766763846,
+      "loess_trend": 3.9811899159041686,
+      "loess_ci_lower": 2.415417489287843,
+      "loess_ci_upper": 5.546962342520494
+    },
+    {
+      "TransactionDayIndex": 73,
+      "total_tx": 2304,
+      "fraud_tx": 135,
+      "fraud_rate_pct": 5.859375,
+      "loess_trend": 3.9355859867230474,
+      "loess_ci_lower": 2.3698135601067216,
+      "loess_ci_upper": 5.501358413339373
+    },
+    {
+      "TransactionDayIndex": 74,
+      "total_tx": 3122,
+      "fraud_tx": 120,
+      "fraud_rate_pct": 3.843689942344651,
+      "loess_trend": 3.8915485889151538,
+      "loess_ci_lower": 2.325776162298828,
+      "loess_ci_upper": 5.4573210155314795
+    },
+    {
+      "TransactionDayIndex": 75,
+      "total_tx": 3054,
+      "fraud_tx": 110,
+      "fraud_rate_pct": 3.6018336607727566,
+      "loess_trend": 3.854007374728099,
+      "loess_ci_lower": 2.288234948111773,
+      "loess_ci_upper": 5.419779801344425
+    },
+    {
+      "TransactionDayIndex": 76,
+      "total_tx": 3456,
+      "fraud_tx": 144,
+      "fraud_rate_pct": 4.166666666666666,
+      "loess_trend": 3.823835656421343,
+      "loess_ci_lower": 2.2580632298050176,
+      "loess_ci_upper": 5.389608083037668
+    },
+    {
+      "TransactionDayIndex": 77,
+      "total_tx": 3006,
+      "fraud_tx": 125,
+      "fraud_rate_pct": 4.1583499667332005,
+      "loess_trend": 3.7987165882337974,
+      "loess_ci_lower": 2.232944161617472,
+      "loess_ci_upper": 5.364489014850123
+    },
+    {
+      "TransactionDayIndex": 78,
+      "total_tx": 3166,
+      "fraud_tx": 100,
+      "fraud_rate_pct": 3.1585596967782688,
+      "loess_trend": 3.776928750748578,
+      "loess_ci_lower": 2.2111563241322525,
+      "loess_ci_upper": 5.342701177364903
+    },
+    {
+      "TransactionDayIndex": 79,
+      "total_tx": 2688,
+      "fraud_tx": 113,
+      "fraud_rate_pct": 4.203869047619048,
+      "loess_trend": 3.7558760117884917,
+      "loess_ci_lower": 2.1901035851721664,
+      "loess_ci_upper": 5.321648438404817
+    },
+    {
+      "TransactionDayIndex": 80,
+      "total_tx": 2204,
+      "fraud_tx": 66,
+      "fraud_rate_pct": 2.9945553539019962,
+      "loess_trend": 3.732123818735727,
+      "loess_ci_lower": 2.1663513921194015,
+      "loess_ci_upper": 5.297896245352052
+    },
+    {
+      "TransactionDayIndex": 81,
+      "total_tx": 2863,
+      "fraud_tx": 105,
+      "fraud_rate_pct": 3.6674816625916873,
+      "loess_trend": 3.7051747885916186,
+      "loess_ci_lower": 2.139402361975293,
+      "loess_ci_upper": 5.270947215207944
+    },
+    {
+      "TransactionDayIndex": 82,
+      "total_tx": 2970,
+      "fraud_tx": 95,
+      "fraud_rate_pct": 3.1986531986531985,
+      "loess_trend": 3.675809814934782,
+      "loess_ci_lower": 2.1100373883184567,
+      "loess_ci_upper": 5.241582241551107
+    },
+    {
+      "TransactionDayIndex": 83,
+      "total_tx": 2934,
+      "fraud_tx": 81,
+      "fraud_rate_pct": 2.7607361963190185,
+      "loess_trend": 3.6465337438680465,
+      "loess_ci_lower": 2.0807613172517208,
+      "loess_ci_upper": 5.212306170484372
+    },
+    {
+      "TransactionDayIndex": 84,
+      "total_tx": 3350,
+      "fraud_tx": 116,
+      "fraud_rate_pct": 3.462686567164179,
+      "loess_trend": 3.618612241628917,
+      "loess_ci_lower": 2.0528398150125913,
+      "loess_ci_upper": 5.184384668245243
+    },
+    {
+      "TransactionDayIndex": 85,
+      "total_tx": 3574,
+      "fraud_tx": 187,
+      "fraud_rate_pct": 5.23223279238948,
+      "loess_trend": 3.5936724713988446,
+      "loess_ci_lower": 2.027900044782519,
+      "loess_ci_upper": 5.15944489801517
+    },
+    {
+      "TransactionDayIndex": 86,
+      "total_tx": 2661,
+      "fraud_tx": 125,
+      "fraud_rate_pct": 4.697482149567832,
+      "loess_trend": 3.573174358115758,
+      "loess_ci_lower": 2.007401931499432,
+      "loess_ci_upper": 5.1389467847320836
+    },
+    {
+      "TransactionDayIndex": 87,
+      "total_tx": 2549,
+      "fraud_tx": 99,
+      "fraud_rate_pct": 3.883876029815614,
+      "loess_trend": 3.557852978161128,
+      "loess_ci_lower": 1.9920805515448026,
+      "loess_ci_upper": 5.123625404777454
+    },
+    {
+      "TransactionDayIndex": 88,
+      "total_tx": 3021,
+      "fraud_tx": 75,
+      "fraud_rate_pct": 2.4826216484607744,
+      "loess_trend": 3.546250003894901,
+      "loess_ci_lower": 1.9804775772785754,
+      "loess_ci_upper": 5.112022430511226
+    },
+    {
+      "TransactionDayIndex": 89,
+      "total_tx": 3226,
+      "fraud_tx": 114,
+      "fraud_rate_pct": 3.533787972721637,
+      "loess_trend": 3.536416288080543,
+      "loess_ci_lower": 1.9706438614642174,
+      "loess_ci_upper": 5.102188714696869
+    },
+    {
+      "TransactionDayIndex": 90,
+      "total_tx": 3353,
+      "fraud_tx": 132,
+      "fraud_rate_pct": 3.9367730390694895,
+      "loess_trend": 3.527256830278617,
+      "loess_ci_lower": 1.9614844036622914,
+      "loess_ci_upper": 5.093029256894942
+    },
+    {
+      "TransactionDayIndex": 91,
+      "total_tx": 4007,
+      "fraud_tx": 180,
+      "fraud_rate_pct": 4.492138757174944,
+      "loess_trend": 3.5167550236385683,
+      "loess_ci_lower": 1.9509825970222427,
+      "loess_ci_upper": 5.082527450254894
+    },
+    {
+      "TransactionDayIndex": 92,
+      "total_tx": 6252,
+      "fraud_tx": 147,
+      "fraud_rate_pct": 2.3512476007677545,
+      "loess_trend": 3.503693524320273,
+      "loess_ci_lower": 1.9379210977039476,
+      "loess_ci_upper": 5.069465950936599
+    },
+    {
+      "TransactionDayIndex": 93,
+      "total_tx": 4524,
+      "fraud_tx": 151,
+      "fraud_rate_pct": 3.3377541998231655,
+      "loess_trend": 3.489283251686626,
+      "loess_ci_lower": 1.9235108250703006,
+      "loess_ci_upper": 5.055055678302952
+    },
+    {
+      "TransactionDayIndex": 94,
+      "total_tx": 2931,
+      "fraud_tx": 81,
+      "fraud_rate_pct": 2.7635619242579326,
+      "loess_trend": 3.475644988343005,
+      "loess_ci_lower": 1.9098725617266796,
+      "loess_ci_upper": 5.041417414959331
+    },
+    {
+      "TransactionDayIndex": 95,
+      "total_tx": 3711,
+      "fraud_tx": 150,
+      "fraud_rate_pct": 4.042037186742118,
+      "loess_trend": 3.466905290803237,
+      "loess_ci_lower": 1.9011328641869116,
+      "loess_ci_upper": 5.0326777174195625
+    },
+    {
+      "TransactionDayIndex": 96,
+      "total_tx": 3243,
+      "fraud_tx": 91,
+      "fraud_rate_pct": 2.80604378661733,
+      "loess_trend": 3.4669492817053817,
+      "loess_ci_lower": 1.9011768550890562,
+      "loess_ci_upper": 5.0327217083217075
+    },
+    {
+      "TransactionDayIndex": 97,
+      "total_tx": 3102,
+      "fraud_tx": 135,
+      "fraud_rate_pct": 4.352030947775629,
+      "loess_trend": 3.4788368248378085,
+      "loess_ci_lower": 1.913064398221483,
+      "loess_ci_upper": 5.044609251454134
+    },
+    {
+      "TransactionDayIndex": 98,
+      "total_tx": 3666,
+      "fraud_tx": 129,
+      "fraud_rate_pct": 3.518821603927987,
+      "loess_trend": 3.5033109251588193,
+      "loess_ci_lower": 1.9375384985424937,
+      "loess_ci_upper": 5.069083351775145
+    },
+    {
+      "TransactionDayIndex": 99,
+      "total_tx": 3301,
+      "fraud_tx": 105,
+      "fraud_rate_pct": 3.180854286579824,
+      "loess_trend": 3.537039235260193,
+      "loess_ci_lower": 1.9712668086438676,
+      "loess_ci_upper": 5.102811661876519
+    },
+    {
+      "TransactionDayIndex": 100,
+      "total_tx": 3052,
+      "fraud_tx": 100,
+      "fraud_rate_pct": 3.2765399737876804,
+      "loess_trend": 3.5763059821060144,
+      "loess_ci_lower": 2.0105335554896886,
+      "loess_ci_upper": 5.14207840872234
+    },
+    {
+      "TransactionDayIndex": 101,
+      "total_tx": 2500,
+      "fraud_tx": 68,
+      "fraud_rate_pct": 2.7199999999999998,
+      "loess_trend": 3.619707975826112,
+      "loess_ci_lower": 2.053935549209786,
+      "loess_ci_upper": 5.185480402442438
+    },
+    {
+      "TransactionDayIndex": 102,
+      "total_tx": 3166,
+      "fraud_tx": 105,
+      "fraud_rate_pct": 3.3164876816171827,
+      "loess_trend": 3.6688905689345246,
+      "loess_ci_lower": 2.1031181423181993,
+      "loess_ci_upper": 5.23466299555085
+    },
+    {
+      "TransactionDayIndex": 103,
+      "total_tx": 3101,
+      "fraud_tx": 97,
+      "fraud_rate_pct": 3.128023218316672,
+      "loess_trend": 3.7275732990275534,
+      "loess_ci_lower": 2.161800872411228,
+      "loess_ci_upper": 5.293345725643879
+    },
+    {
+      "TransactionDayIndex": 104,
+      "total_tx": 3115,
+      "fraud_tx": 111,
+      "fraud_rate_pct": 3.5634028892455856,
+      "loess_trend": 3.7970205394218897,
+      "loess_ci_lower": 2.231248112805564,
+      "loess_ci_upper": 5.362792966038215
+    },
+    {
+      "TransactionDayIndex": 105,
+      "total_tx": 3034,
+      "fraud_tx": 132,
+      "fraud_rate_pct": 4.350692155570204,
+      "loess_trend": 3.8757914097511197,
+      "loess_ci_lower": 2.3100189831347944,
+      "loess_ci_upper": 5.441563836367445
+    },
+    {
+      "TransactionDayIndex": 106,
+      "total_tx": 3221,
+      "fraud_tx": 152,
+      "fraud_rate_pct": 4.719031356721515,
+      "loess_trend": 3.960092765448432,
+      "loess_ci_lower": 2.394320338832107,
+      "loess_ci_upper": 5.5258651920647575
+    },
+    {
+      "TransactionDayIndex": 107,
+      "total_tx": 2809,
+      "fraud_tx": 127,
+      "fraud_rate_pct": 4.521181915272339,
+      "loess_trend": 4.046722164687069,
+      "loess_ci_lower": 2.480949738070744,
+      "loess_ci_upper": 5.612494591303395
+    },
+    {
+      "TransactionDayIndex": 108,
+      "total_tx": 2287,
+      "fraud_tx": 96,
+      "fraud_rate_pct": 4.19763882815916,
+      "loess_trend": 4.131126215378109,
+      "loess_ci_lower": 2.565353788761784,
+      "loess_ci_upper": 5.6968986419944345
+    },
+    {
+      "TransactionDayIndex": 109,
+      "total_tx": 3151,
+      "fraud_tx": 133,
+      "fraud_rate_pct": 4.220882259600127,
+      "loess_trend": 4.207696666749317,
+      "loess_ci_lower": 2.641924240132992,
+      "loess_ci_upper": 5.773469093365643
+    },
+    {
+      "TransactionDayIndex": 110,
+      "total_tx": 3018,
+      "fraud_tx": 117,
+      "fraud_rate_pct": 3.876739562624255,
+      "loess_trend": 4.270667179014389,
+      "loess_ci_lower": 2.7048947523980633,
+      "loess_ci_upper": 5.836439605630714
+    },
+    {
+      "TransactionDayIndex": 111,
+      "total_tx": 3180,
+      "fraud_tx": 102,
+      "fraud_rate_pct": 3.207547169811321,
+      "loess_trend": 4.31651760492679,
+      "loess_ci_lower": 2.7507451783104644,
+      "loess_ci_upper": 5.882290031543115
+    },
+    {
+      "TransactionDayIndex": 112,
+      "total_tx": 3225,
+      "fraud_tx": 139,
+      "fraud_rate_pct": 4.310077519379845,
+      "loess_trend": 4.343095362632149,
+      "loess_ci_lower": 2.777322936015824,
+      "loess_ci_upper": 5.9088677892484744
+    },
+    {
+      "TransactionDayIndex": 113,
+      "total_tx": 3227,
+      "fraud_tx": 161,
+      "fraud_rate_pct": 4.989154013015185,
+      "loess_trend": 4.350949853110104,
+      "loess_ci_lower": 2.785177426493779,
+      "loess_ci_upper": 5.91672227972643
+    },
+    {
+      "TransactionDayIndex": 114,
+      "total_tx": 2758,
+      "fraud_tx": 150,
+      "fraud_rate_pct": 5.4387237128353885,
+      "loess_trend": 4.341549244132632,
+      "loess_ci_lower": 2.7757768175163067,
+      "loess_ci_upper": 5.907321670748957
+    },
+    {
+      "TransactionDayIndex": 115,
+      "total_tx": 2461,
+      "fraud_tx": 139,
+      "fraud_rate_pct": 5.648110524177163,
+      "loess_trend": 4.316278416211345,
+      "loess_ci_lower": 2.7505059895950197,
+      "loess_ci_upper": 5.88205084282767
+    },
+    {
+      "TransactionDayIndex": 116,
+      "total_tx": 3111,
+      "fraud_tx": 163,
+      "fraud_rate_pct": 5.239472838315654,
+      "loess_trend": 4.277691869756564,
+      "loess_ci_lower": 2.7119194431402383,
+      "loess_ci_upper": 5.843464296372889
+    },
+    {
+      "TransactionDayIndex": 117,
+      "total_tx": 3042,
+      "fraud_tx": 194,
+      "fraud_rate_pct": 6.377383300460224,
+      "loess_trend": 4.230567425879095,
+      "loess_ci_lower": 2.66479499926277,
+      "loess_ci_upper": 5.796339852495421
+    },
+    {
+      "TransactionDayIndex": 118,
+      "total_tx": 3179,
+      "fraud_tx": 117,
+      "fraud_rate_pct": 3.6804026423403586,
+      "loess_trend": 4.1788647510148955,
+      "loess_ci_lower": 2.61309232439857,
+      "loess_ci_upper": 5.744637177631221
+    },
+    {
+      "TransactionDayIndex": 119,
+      "total_tx": 3300,
+      "fraud_tx": 145,
+      "fraud_rate_pct": 4.393939393939394,
+      "loess_trend": 4.125850450813484,
+      "loess_ci_lower": 2.560078024197159,
+      "loess_ci_upper": 5.691622877429809
+    },
+    {
+      "TransactionDayIndex": 120,
+      "total_tx": 3941,
+      "fraud_tx": 181,
+      "fraud_rate_pct": 4.592742958639939,
+      "loess_trend": 4.073157167222786,
+      "loess_ci_lower": 2.5073847406064607,
+      "loess_ci_upper": 5.638929593839111
+    },
+    {
+      "TransactionDayIndex": 121,
+      "total_tx": 3017,
+      "fraud_tx": 121,
+      "fraud_rate_pct": 4.010606562810739,
+      "loess_trend": 4.019834699663657,
+      "loess_ci_lower": 2.454062273047332,
+      "loess_ci_upper": 5.5856071262799825
+    },
+    {
+      "TransactionDayIndex": 122,
+      "total_tx": 2507,
+      "fraud_tx": 64,
+      "fraud_rate_pct": 2.5528520143597926,
+      "loess_trend": 3.963452872991177,
+      "loess_ci_lower": 2.397680446374851,
+      "loess_ci_upper": 5.529225299607503
+    },
+    {
+      "TransactionDayIndex": 123,
+      "total_tx": 3390,
+      "fraud_tx": 128,
+      "fraud_rate_pct": 3.775811209439528,
+      "loess_trend": 3.9032755769180834,
+      "loess_ci_lower": 2.3375031503017576,
+      "loess_ci_upper": 5.469048003534409
+    },
+    {
+      "TransactionDayIndex": 124,
+      "total_tx": 4202,
+      "fraud_tx": 89,
+      "fraud_rate_pct": 2.1180390290337936,
+      "loess_trend": 3.840465338591534,
+      "loess_ci_lower": 2.274692911975208,
+      "loess_ci_upper": 5.40623776520786
+    },
+    {
+      "TransactionDayIndex": 125,
+      "total_tx": 3467,
+      "fraud_tx": 148,
+      "fraud_rate_pct": 4.268820305739833,
+      "loess_trend": 3.7778030997489043,
+      "loess_ci_lower": 2.2120306731325785,
+      "loess_ci_upper": 5.34357552636523
+    },
+    {
+      "TransactionDayIndex": 126,
+      "total_tx": 3051,
+      "fraud_tx": 102,
+      "fraud_rate_pct": 3.343166175024582,
+      "loess_trend": 3.7207790311417503,
+      "loess_ci_lower": 2.1550066045254246,
+      "loess_ci_upper": 5.286551457758076
+    },
+    {
+      "TransactionDayIndex": 127,
+      "total_tx": 3335,
+      "fraud_tx": 84,
+      "fraud_rate_pct": 2.5187406296851576,
+      "loess_trend": 3.6714259795176263,
+      "loess_ci_lower": 2.105653552901301,
+      "loess_ci_upper": 5.237198406133952
+    },
+    {
+      "TransactionDayIndex": 128,
+      "total_tx": 2507,
+      "fraud_tx": 69,
+      "fraud_rate_pct": 2.7522935779816518,
+      "loess_trend": 3.630503908458223,
+      "loess_ci_lower": 2.064731481841897,
+      "loess_ci_upper": 5.196276335074549
+    },
+    {
+      "TransactionDayIndex": 129,
+      "total_tx": 2348,
+      "fraud_tx": 130,
+      "fraud_rate_pct": 5.536626916524702,
+      "loess_trend": 3.5992436382186694,
+      "loess_ci_lower": 2.033471211602344,
+      "loess_ci_upper": 5.165016064834995
+    },
+    {
+      "TransactionDayIndex": 130,
+      "total_tx": 2807,
+      "fraud_tx": 95,
+      "fraud_rate_pct": 3.3843961524759525,
+      "loess_trend": 3.5787543064754255,
+      "loess_ci_lower": 2.0129818798591,
+      "loess_ci_upper": 5.144526733091751
+    },
+    {
+      "TransactionDayIndex": 131,
+      "total_tx": 2822,
+      "fraud_tx": 105,
+      "fraud_rate_pct": 3.720765414599575,
+      "loess_trend": 3.5683880153970815,
+      "loess_ci_lower": 2.002615588780756,
+      "loess_ci_upper": 5.134160442013407
+    },
+    {
+      "TransactionDayIndex": 132,
+      "total_tx": 2752,
+      "fraud_tx": 108,
+      "fraud_rate_pct": 3.9244186046511627,
+      "loess_trend": 3.5674458982871737,
+      "loess_ci_lower": 2.0016734716708484,
+      "loess_ci_upper": 5.133218324903499
+    },
+    {
+      "TransactionDayIndex": 133,
+      "total_tx": 2687,
+      "fraud_tx": 136,
+      "fraud_rate_pct": 5.061406773353181,
+      "loess_trend": 3.573467556242766,
+      "loess_ci_lower": 2.0076951296264403,
+      "loess_ci_upper": 5.139239982859092
+    },
+    {
+      "TransactionDayIndex": 134,
+      "total_tx": 2937,
+      "fraud_tx": 103,
+      "fraud_rate_pct": 3.5069799114742937,
+      "loess_trend": 3.5813024747548643,
+      "loess_ci_lower": 2.0155300481385385,
+      "loess_ci_upper": 5.14707490137119
+    },
+    {
+      "TransactionDayIndex": 135,
+      "total_tx": 2429,
+      "fraud_tx": 90,
+      "fraud_rate_pct": 3.705228489090161,
+      "loess_trend": 3.584728720380123,
+      "loess_ci_lower": 2.0189562937637975,
+      "loess_ci_upper": 5.150501146996448
+    },
+    {
+      "TransactionDayIndex": 136,
+      "total_tx": 2048,
+      "fraud_tx": 73,
+      "fraud_rate_pct": 3.564453125,
+      "loess_trend": 3.5799101147906116,
+      "loess_ci_lower": 2.0141376881742863,
+      "loess_ci_upper": 5.145682541406937
+    },
+    {
+      "TransactionDayIndex": 137,
+      "total_tx": 2914,
+      "fraud_tx": 69,
+      "fraud_rate_pct": 2.367879203843514,
+      "loess_trend": 3.565859589574175,
+      "loess_ci_lower": 2.0000871629578496,
+      "loess_ci_upper": 5.1316320161905
+    },
+    {
+      "TransactionDayIndex": 138,
+      "total_tx": 2846,
+      "fraud_tx": 112,
+      "fraud_rate_pct": 3.9353478566408993,
+      "loess_trend": 3.5423169831860704,
+      "loess_ci_lower": 1.9765445565697448,
+      "loess_ci_upper": 5.108089409802396
+    },
+    {
+      "TransactionDayIndex": 139,
+      "total_tx": 2769,
+      "fraud_tx": 61,
+      "fraud_rate_pct": 2.2029613578909353,
+      "loess_trend": 3.510286866180713,
+      "loess_ci_lower": 1.9445144395643876,
+      "loess_ci_upper": 5.076059292797039
+    },
+    {
+      "TransactionDayIndex": 140,
+      "total_tx": 2629,
+      "fraud_tx": 103,
+      "fraud_rate_pct": 3.917839482693039,
+      "loess_trend": 3.470898472595658,
+      "loess_ci_lower": 1.9051260459793327,
+      "loess_ci_upper": 5.036670899211984
+    },
+    {
+      "TransactionDayIndex": 141,
+      "total_tx": 3000,
+      "fraud_tx": 131,
+      "fraud_rate_pct": 4.366666666666666,
+      "loess_trend": 3.42870780550301,
+      "loess_ci_lower": 1.8629353788866843,
+      "loess_ci_upper": 4.994480232119336
+    },
+    {
+      "TransactionDayIndex": 142,
+      "total_tx": 2391,
+      "fraud_tx": 103,
+      "fraud_rate_pct": 4.307820995399415,
+      "loess_trend": 3.3880835890826204,
+      "loess_ci_lower": 1.8223111624662949,
+      "loess_ci_upper": 4.953856015698946
+    },
+    {
+      "TransactionDayIndex": 143,
+      "total_tx": 2064,
+      "fraud_tx": 71,
+      "fraud_rate_pct": 3.439922480620155,
+      "loess_trend": 3.3517025786801287,
+      "loess_ci_lower": 1.7859301520638031,
+      "loess_ci_upper": 4.917475005296454
+    },
+    {
+      "TransactionDayIndex": 144,
+      "total_tx": 2718,
+      "fraud_tx": 90,
+      "fraud_rate_pct": 3.3112582781456954,
+      "loess_trend": 3.3181827806601047,
+      "loess_ci_lower": 1.7524103540437792,
+      "loess_ci_upper": 4.88395520727643
+    },
+    {
+      "TransactionDayIndex": 145,
+      "total_tx": 2668,
+      "fraud_tx": 67,
+      "fraud_rate_pct": 2.5112443778110944,
+      "loess_trend": 3.286878145330362,
+      "loess_ci_lower": 1.7211057187140366,
+      "loess_ci_upper": 4.852650571946688
+    },
+    {
+      "TransactionDayIndex": 146,
+      "total_tx": 2990,
+      "fraud_tx": 98,
+      "fraud_rate_pct": 3.2775919732441468,
+      "loess_trend": 3.256342351850722,
+      "loess_ci_lower": 1.6905699252343964,
+      "loess_ci_upper": 4.822114778467047
+    },
+    {
+      "TransactionDayIndex": 147,
+      "total_tx": 2718,
+      "fraud_tx": 79,
+      "fraud_rate_pct": 2.9065489330389993,
+      "loess_trend": 3.2248100382768015,
+      "loess_ci_lower": 1.659037611660476,
+      "loess_ci_upper": 4.790582464893127
+    },
+    {
+      "TransactionDayIndex": 148,
+      "total_tx": 3060,
+      "fraud_tx": 86,
+      "fraud_rate_pct": 2.8104575163398695,
+      "loess_trend": 3.1902360931272784,
+      "loess_ci_lower": 1.6244636665109529,
+      "loess_ci_upper": 4.756008519743604
+    },
+    {
+      "TransactionDayIndex": 149,
+      "total_tx": 2289,
+      "fraud_tx": 66,
+      "fraud_rate_pct": 2.8833551769331587,
+      "loess_trend": 3.152283243954835,
+      "loess_ci_lower": 1.5865108173385096,
+      "loess_ci_upper": 4.718055670571161
+    },
+    {
+      "TransactionDayIndex": 150,
+      "total_tx": 2209,
+      "fraud_tx": 69,
+      "fraud_rate_pct": 3.123585332729742,
+      "loess_trend": 3.113545649412138,
+      "loess_ci_lower": 1.5477732227958125,
+      "loess_ci_upper": 4.679318076028464
+    },
+    {
+      "TransactionDayIndex": 151,
+      "total_tx": 3101,
+      "fraud_tx": 99,
+      "fraud_rate_pct": 3.1925185424056757,
+      "loess_trend": 3.0786790556381085,
+      "loess_ci_lower": 1.512906629021783,
+      "loess_ci_upper": 4.644451482254434
+    },
+    {
+      "TransactionDayIndex": 152,
+      "total_tx": 3896,
+      "fraud_tx": 120,
+      "fraud_rate_pct": 3.0800821355236137,
+      "loess_trend": 3.0511835272678667,
+      "loess_ci_lower": 1.4854111006515411,
+      "loess_ci_upper": 4.616955953884192
+    },
+    {
+      "TransactionDayIndex": 153,
+      "total_tx": 3105,
+      "fraud_tx": 126,
+      "fraud_rate_pct": 4.057971014492753,
+      "loess_trend": 3.0318864318783554,
+      "loess_ci_lower": 1.4661140052620298,
+      "loess_ci_upper": 4.597658858494681
+    },
+    {
+      "TransactionDayIndex": 154,
+      "total_tx": 3783,
+      "fraud_tx": 94,
+      "fraud_rate_pct": 2.484800422944753,
+      "loess_trend": 3.0222351338201965,
+      "loess_ci_lower": 1.456462707203871,
+      "loess_ci_upper": 4.588007560436522
+    },
+    {
+      "TransactionDayIndex": 155,
+      "total_tx": 3352,
+      "fraud_tx": 119,
+      "fraud_rate_pct": 3.5501193317422435,
+      "loess_trend": 3.0223770973878747,
+      "loess_ci_lower": 1.4566046707715492,
+      "loess_ci_upper": 4.5881495240042005
+    },
+    {
+      "TransactionDayIndex": 156,
+      "total_tx": 2575,
+      "fraud_tx": 54,
+      "fraud_rate_pct": 2.0970873786407767,
+      "loess_trend": 3.0317911514289624,
+      "loess_ci_lower": 1.4660187248126368,
+      "loess_ci_upper": 4.597563578045288
+    },
+    {
+      "TransactionDayIndex": 157,
+      "total_tx": 2259,
+      "fraud_tx": 69,
+      "fraud_rate_pct": 3.054448871181939,
+      "loess_trend": 3.0500788085969424,
+      "loess_ci_lower": 1.4843063819806168,
+      "loess_ci_upper": 4.615851235213268
+    },
+    {
+      "TransactionDayIndex": 158,
+      "total_tx": 3048,
+      "fraud_tx": 81,
+      "fraud_rate_pct": 2.65748031496063,
+      "loess_trend": 3.076450862571544,
+      "loess_ci_lower": 1.5106784359552183,
+      "loess_ci_upper": 4.64222328918787
+    },
+    {
+      "TransactionDayIndex": 159,
+      "total_tx": 2845,
+      "fraud_tx": 89,
+      "fraud_rate_pct": 3.1282952548330405,
+      "loess_trend": 3.10738044233801,
+      "loess_ci_lower": 1.5416080157216843,
+      "loess_ci_upper": 4.673152868954335
+    },
+    {
+      "TransactionDayIndex": 160,
+      "total_tx": 2878,
+      "fraud_tx": 85,
+      "fraud_rate_pct": 2.953439888811675,
+      "loess_trend": 3.1401782267458596,
+      "loess_ci_lower": 1.574405800129534,
+      "loess_ci_upper": 4.705950653362185
+    },
+    {
+      "TransactionDayIndex": 161,
+      "total_tx": 2854,
+      "fraud_tx": 68,
+      "fraud_rate_pct": 2.3826208829712687,
+      "loess_trend": 3.174693904153602,
+      "loess_ci_lower": 1.6089214775372767,
+      "loess_ci_upper": 4.7404663307699275
+    },
+    {
+      "TransactionDayIndex": 162,
+      "total_tx": 3233,
+      "fraud_tx": 114,
+      "fraud_rate_pct": 3.5261367151252707,
+      "loess_trend": 3.211067797082327,
+      "loess_ci_lower": 1.6452953704660016,
+      "loess_ci_upper": 4.7768402236986525
+    },
+    {
+      "TransactionDayIndex": 163,
+      "total_tx": 2880,
+      "fraud_tx": 136,
+      "fraud_rate_pct": 4.722222222222222,
+      "loess_trend": 3.2511982734164913,
+      "loess_ci_lower": 1.6854258468001657,
+      "loess_ci_upper": 4.816970700032817
+    },
+    {
+      "TransactionDayIndex": 164,
+      "total_tx": 2988,
+      "fraud_tx": 77,
+      "fraud_rate_pct": 2.5769745649263722,
+      "loess_trend": 3.2979360788404044,
+      "loess_ci_lower": 1.7321636522240789,
+      "loess_ci_upper": 4.86370850545673
+    },
+    {
+      "TransactionDayIndex": 165,
+      "total_tx": 3038,
+      "fraud_tx": 73,
+      "fraud_rate_pct": 2.402896642527979,
+      "loess_trend": 3.352735027799963,
+      "loess_ci_lower": 1.7869626011836373,
+      "loess_ci_upper": 4.918507454416289
+    },
+    {
+      "TransactionDayIndex": 166,
+      "total_tx": 2931,
+      "fraud_tx": 94,
+      "fraud_rate_pct": 3.207096554077107,
+      "loess_trend": 3.4146751365723134,
+      "loess_ci_lower": 1.8489027099559878,
+      "loess_ci_upper": 4.980447563188639
+    },
+    {
+      "TransactionDayIndex": 167,
+      "total_tx": 3020,
+      "fraud_tx": 119,
+      "fraud_rate_pct": 3.940397350993378,
+      "loess_trend": 3.4800573051059676,
+      "loess_ci_lower": 1.914284878489642,
+      "loess_ci_upper": 5.045829731722293
+    },
+    {
+      "TransactionDayIndex": 168,
+      "total_tx": 2948,
+      "fraud_tx": 116,
+      "fraud_rate_pct": 3.934871099050204,
+      "loess_trend": 3.545132353836937,
+      "loess_ci_lower": 1.9793599272206113,
+      "loess_ci_upper": 5.110904780453263
+    },
+    {
+      "TransactionDayIndex": 169,
+      "total_tx": 3191,
+      "fraud_tx": 146,
+      "fraud_rate_pct": 4.575368223127546,
+      "loess_trend": 3.608958621908387,
+      "loess_ci_lower": 2.043186195292061,
+      "loess_ci_upper": 5.174731048524713
+    },
+    {
+      "TransactionDayIndex": 170,
+      "total_tx": 2409,
+      "fraud_tx": 101,
+      "fraud_rate_pct": 4.192611041926111,
+      "loess_trend": 3.6635829715314516,
+      "loess_ci_lower": 2.0978105449151263,
+      "loess_ci_upper": 5.229355398147777
+    },
+    {
+      "TransactionDayIndex": 171,
+      "total_tx": 2795,
+      "fraud_tx": 68,
+      "fraud_rate_pct": 2.4329159212880143,
+      "loess_trend": 3.717199204874787,
+      "loess_ci_lower": 2.151426778258461,
+      "loess_ci_upper": 5.282971631491113
+    },
+    {
+      "TransactionDayIndex": 172,
+      "total_tx": 3160,
+      "fraud_tx": 81,
+      "fraud_rate_pct": 2.5632911392405067,
+      "loess_trend": 3.770410321516105,
+      "loess_ci_lower": 2.204637894899779,
+      "loess_ci_upper": 5.336182748132431
+    },
+    {
+      "TransactionDayIndex": 173,
+      "total_tx": 2866,
+      "fraud_tx": 142,
+      "fraud_rate_pct": 4.954640614096301,
+      "loess_trend": 3.823242156620721,
+      "loess_ci_lower": 2.257469730004395,
+      "loess_ci_upper": 5.389014583237047
+    },
+    {
+      "TransactionDayIndex": 174,
+      "total_tx": 2837,
+      "fraud_tx": 87,
+      "fraud_rate_pct": 3.0666196686640816,
+      "loess_trend": 3.8758256683398966,
+      "loess_ci_lower": 2.310053241723571,
+      "loess_ci_upper": 5.441598094956222
+    },
+    {
+      "TransactionDayIndex": 175,
+      "total_tx": 2683,
+      "fraud_tx": 108,
+      "fraud_rate_pct": 4.025344763324636,
+      "loess_trend": 3.928147979722913,
+      "loess_ci_lower": 2.3623755531065873,
+      "loess_ci_upper": 5.493920406339239
+    },
+    {
+      "TransactionDayIndex": 176,
+      "total_tx": 3032,
+      "fraud_tx": 145,
+      "fraud_rate_pct": 4.782321899736148,
+      "loess_trend": 3.98029304960995,
+      "loess_ci_lower": 2.4145206229936242,
+      "loess_ci_upper": 5.546065476226276
+    },
+    {
+      "TransactionDayIndex": 177,
+      "total_tx": 2364,
+      "fraud_tx": 109,
+      "fraud_rate_pct": 4.61082910321489,
+      "loess_trend": 4.03229245393264,
+      "loess_ci_lower": 2.4665200273163146,
+      "loess_ci_upper": 5.598064880548965
+    },
+    {
+      "TransactionDayIndex": 178,
+      "total_tx": 2068,
+      "fraud_tx": 88,
+      "fraud_rate_pct": 4.25531914893617,
+      "loess_trend": 4.084012019324638,
+      "loess_ci_lower": 2.518239592708313,
+      "loess_ci_upper": 5.649784445940964
+    },
+    {
+      "TransactionDayIndex": 179,
+      "total_tx": 2177,
+      "fraud_tx": 66,
+      "fraud_rate_pct": 3.031694993109784,
+      "loess_trend": 4.135210990118487,
+      "loess_ci_lower": 2.5694385635021613,
+      "loess_ci_upper": 5.700983416734812
+    },
+    {
+      "TransactionDayIndex": 180,
+      "total_tx": 2618,
+      "fraud_tx": 98,
+      "fraud_rate_pct": 3.7433155080213902,
+      "loess_trend": 4.1856813689568115,
+      "loess_ci_lower": 2.619908942340486,
+      "loess_ci_upper": 5.751453795573137
+    },
+    {
+      "TransactionDayIndex": 181,
+      "total_tx": 2739,
+      "fraud_tx": 122,
+      "fraud_rate_pct": 4.454180357794816,
+      "loess_trend": 4.235429490550994,
+      "loess_ci_lower": 2.669657063934669,
+      "loess_ci_upper": 5.80120191716732
+    },
+    {
+      "TransactionDayIndex": 182,
+      "total_tx": 2754,
+      "fraud_tx": 119,
+      "fraud_rate_pct": 4.320987654320987,
+      "loess_trend": 4.284586878845984,
+      "loess_ci_lower": 2.718814452229659,
+      "loess_ci_upper": 5.85035930546231
+    }
+  ],
+  "weekly_cycle_relative": [
+    {
+      "DayOfWeekIndex": 0,
+      "total_tx": 86377,
+      "fraud_tx": 3211,
+      "fraud_rate_pct": 3.717424777429177
+    },
+    {
+      "DayOfWeekIndex": 1,
+      "total_tx": 98502,
+      "fraud_tx": 3550,
+      "fraud_rate_pct": 3.603987736289618
+    },
+    {
+      "DayOfWeekIndex": 2,
+      "total_tx": 79834,
+      "fraud_tx": 2963,
+      "fraud_rate_pct": 3.711451261367337
+    },
+    {
+      "DayOfWeekIndex": 3,
+      "total_tx": 70223,
+      "fraud_tx": 2503,
+      "fraud_rate_pct": 3.564359255514575
+    },
+    {
+      "DayOfWeekIndex": 4,
+      "total_tx": 85433,
+      "fraud_tx": 2687,
+      "fraud_rate_pct": 3.1451546826167873
+    },
+    {
+      "DayOfWeekIndex": 5,
+      "total_tx": 84815,
+      "fraud_tx": 2803,
+      "fraud_rate_pct": 3.3048399457643103
+    },
+    {
+      "DayOfWeekIndex": 6,
+      "total_tx": 85356,
+      "fraud_tx": 2946,
+      "fraud_rate_pct": 3.4514269647124984
+    }
+  ]
+}
